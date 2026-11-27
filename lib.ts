@@ -1,0 +1,11 @@
+export const SITE_URL = (process.env.SITE_URL ?? "http://localhost:3000").replace(/\/$/, "");
+export const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+/** Open Graph pentru subpagini (Next înlocuiește tot obiectul, deci repetăm imaginea). */
+export const og = (title: string, description: string, url: string) => ({
+  type: "website" as const, locale: "ro_RO", siteName: "Aurum Amanet (demo)", title, description, url,
+  images: [{ url: "og.jpg", width: 1200, height: 630, alt: "Aurum Amanet, Tecuci — site demonstrativ" }],
+});
+
+/** Link WhatsApp cu mesaj precompletat (fără număr = utilizatorul alege contactul). */
+export const waLink = (text: string, numar = "") => `https://wa.me/${numar}?text=${encodeURIComponent(text)}`;
