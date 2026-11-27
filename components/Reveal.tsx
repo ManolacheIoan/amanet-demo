@@ -1,10 +1,12 @@
 "use client";
-import { LazyMotion, domAnimation, m, useReducedMotion, MotionConfig } from "framer-motion";
+import { LazyMotion, m, useReducedMotion, MotionConfig } from "framer-motion";
+
+const features = () => import("./motion-features").then((r) => r.default);
 
 /** Furnizor Framer Motion (bundle redus) care respectă prefers-reduced-motion. */
 export function MotionRoot({ children }: { children: React.ReactNode }) {
   return (
-    <LazyMotion features={domAnimation} strict>
+    <LazyMotion features={features} strict>
       <MotionConfig reducedMotion="user">{children}</MotionConfig>
     </LazyMotion>
   );

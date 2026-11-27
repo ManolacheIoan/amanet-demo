@@ -7,8 +7,8 @@ import { DemoBand } from "@/components/Header";
 import { MotionRoot } from "@/components/Reveal";
 
 // next/font descarcă fonturile la build și le servește de pe același domeniu.
-const manrope = Manrope({ subsets: ["latin", "latin-ext"], variable: "--font-manrope", display: "swap" });
-const bodoni = Bodoni_Moda({ subsets: ["latin", "latin-ext"], weight: ["400", "500"], style: ["normal", "italic"], variable: "--font-bodoni", display: "swap" });
+const manrope = Manrope({ subsets: ["latin", "latin-ext"], variable: "--font-manrope", display: "swap", preload: false });
+const bodoni = Bodoni_Moda({ subsets: ["latin", "latin-ext"], variable: "--font-bodoni", display: "swap" });
 
 const title = "Amanet Tecuci — bani pe loc pe aur și electronice | Aurum Amanet (demo)";
 const description = "Amanet Tecuci și amanet aur Galați: împrumut pe loc pe bijuterii din aur, argint, ceasuri, telefoane și laptopuri. Evaluare gratuită, fără obligații. Site demonstrativ, firmă fictivă.";

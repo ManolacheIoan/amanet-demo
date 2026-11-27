@@ -23,16 +23,23 @@ export default function Home() {
       <main id="continut">
         {/* 1. HERO */}
         <section aria-labelledby="hero-title" className="velvet relative -mt-20 overflow-hidden pt-20 md:-mt-24 md:pt-24">
-          <div className="absolute inset-y-0 right-0 w-full md:w-[58%] lg:w-[52%]">
-            <Photo name="hero" priority badge={false} sizes="(min-width:768px) 55vw, 100vw" className="h-full !bg-transparent" imgClassName="opacity-60 md:opacity-90" />
-            <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-carbon via-carbon/60 to-carbon/20 md:bg-gradient-to-r md:from-carbon md:via-carbon/50 md:to-transparent" />
+          <div className="absolute inset-y-0 right-0 hidden md:block md:w-[58%] lg:w-[52%]">
+            <Photo name="hero" priority badge={false} sizes="55vw" className="h-full !bg-transparent" imgClassName="opacity-90" />
+            <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-carbon via-carbon/50 to-transparent" />
             <span className="photo-badge">Foto stock · exemplu</span>
           </div>
-          <div className="relative mx-auto grid min-h-[calc(100svh-2.25rem)] max-w-7xl items-center px-5 pb-20 pt-16 md:min-h-[44rem] md:px-8 md:pb-24">
+          <div className="relative mx-auto grid max-w-7xl items-center px-5 pb-20 pt-10 md:min-h-[44rem] md:px-8 md:pb-24">
             <div className="max-w-2xl">
+              {/* Pe mobil: medalion cu bijuteria, ramă aurie dublă (ca o vitrină rotundă) */}
+              <div className="relative mb-10 h-44 w-44 md:hidden">
+                <div aria-hidden="true" className="absolute -inset-3 rounded-full border border-aur/30" />
+                <div aria-hidden="true" className="seal-shine absolute -inset-3 rounded-full" />
+                <Photo name="hero" priority badge={false} sizes="176px" className="h-full w-full rounded-full border border-aur/70 shadow-[0_0_60px_-10px_rgb(200_169_106/.45)]" imgClassName="scale-125" />
+                <span className="photo-badge !-bottom-3 !right-auto !left-1/2 -translate-x-1/2 whitespace-nowrap">Foto stock · exemplu</span>
+              </div>
               <p className="eyebrow flex items-center gap-3 text-aur"><span className="h-px w-10 bg-aur" />Casă de amanet · Tecuci</p>
               <h1 id="hero-title" className="mt-7 font-serif text-[2.75rem] leading-[1.02] text-ivoire sm:text-6xl lg:text-[5.2rem]">
-                Bani pe loc, <em className="shimmer not-italic md:italic">în siguranță</em>, pe bunurile tale de valoare
+                Bani pe loc, <em className="shimmer not-italic">în siguranță</em>, pe bunurile tale de valoare
               </h1>
               <p className="mt-7 max-w-md text-lg leading-relaxed text-fum md:text-xl">Evaluare gratuită, fără obligații.</p>
               <div className="mt-10 flex flex-col gap-3 sm:flex-row">
